@@ -34,3 +34,4 @@ For Apple Silicon building for amd64 servers:
 podman build --platform linux/amd64 --format docker -t <registry>/<namespace>/cs2gamecloud:latest .
 podman push <registry>/<namespace>/cs2gamecloud:latest
 ```
+
