@@ -33,4 +33,4 @@ podman build --platform linux/amd64 --format docker -t <registry>/<namespace>/cs
 podman push <registry>/<namespace>/cs2gamecloud:latest
 ```
 
-
+test
