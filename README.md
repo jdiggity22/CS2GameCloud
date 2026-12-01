@@ -1,3 +1,5 @@
+[![Docker Image CI](https://github.com/jdiggity22/CS2GameCloud/actions/workflows/docker-image.yml/badge.svg)](https://github.com/jdiggity22/CS2GameCloud/actions/workflows/docker-image.yml)
+
 # CS2GameCloud
 
 A simple static web app served by nginx, packaged as a container.
